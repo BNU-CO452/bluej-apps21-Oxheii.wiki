@@ -82,6 +82,8 @@ Code needs to be added to:-
 
 Testing Stage 2 Print:
 ------------------------------------------------------------------------
+![Testing Stage 2 - Grade](https://user-images.githubusercontent.com/91742457/141503756-381a3b2c-3910-413b-b427-b23e0006fd52.PNG)
+--------------------------------------------------------------------------
 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
