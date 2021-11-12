@@ -101,7 +101,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
+1. Feature - Print/Improvement - I wish i could get the layout of the print to stand out properly in order for other people to understand whats going on/Limitation - lack of knowledge on how Java works.
 2. Feature/Improvement/Limitation
 3. Feature/Improvement/Limitation
 4. Feature/Improvement/Limitation
