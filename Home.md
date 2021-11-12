@@ -60,6 +60,10 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
+------------------------------------------------------------------------
+Testing Stage 1 print:
+![image](https://user-images.githubusercontent.com/91742457/141451467-31ee3a87-33d3-41d1-9da8-c482c0e6ec8d.png)
+--------------------------------------------------------------------------
 
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
