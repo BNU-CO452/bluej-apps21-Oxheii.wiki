@@ -42,7 +42,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
+![Testing Stage 2 - Grade - Copy](https://user-images.githubusercontent.com/91742457/141504004-5584c251-1d5c-436a-af32-884c04388893.PNG)
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 
