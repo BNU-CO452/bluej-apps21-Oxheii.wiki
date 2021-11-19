@@ -65,7 +65,9 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+Testing Stage 2 Images:
+![Stage 2 Test](https://user-images.githubusercontent.com/91742457/142646888-a88e0a48-a2c1-4340-b9e1-3e63502f270e.PNG)
+
 
 [A Link to the Terminal Window Printout of Tests Stage 1]()     
 [A Link to the Terminal Window Printout of Tests Stage 2]()        
@@ -75,8 +77,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Listing certain stock amounts/to improve the work i hope to add a list certain amount of stock in as a feature which would improve the app in general/Limitation is the lack of knowledge and time i had.
