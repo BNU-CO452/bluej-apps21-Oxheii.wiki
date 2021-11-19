@@ -70,7 +70,7 @@ Testing Stage 2 Images:
 
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Oxheii/blob/master/app213-products/tests/Test%201%20Terminal%20Window.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Oxheii/blob/master/app213-products/tests/Test%202%20Terminal%20Window.txt)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
