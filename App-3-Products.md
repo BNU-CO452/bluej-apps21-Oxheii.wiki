@@ -69,7 +69,7 @@ Testing Stage 2 Images:
 ![Stage 2 Test](https://user-images.githubusercontent.com/91742457/142646888-a88e0a48-a2c1-4340-b9e1-3e63502f270e.PNG)
 
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Oxheii/blob/master/app213-products/tests/Test%201%20Terminal%20Window.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 2]()        
 
 ## Evaluation
