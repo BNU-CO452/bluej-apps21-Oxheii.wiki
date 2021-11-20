@@ -1,6 +1,5 @@
 # App21-04: Stock Application (with console based UI)
 *Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
-![IJ Image](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
 
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the ProductList which contained a list of products that were being delivered and sold.
