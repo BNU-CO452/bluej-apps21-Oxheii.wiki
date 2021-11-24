@@ -91,7 +91,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
+[Tests 1 to 2.txt]()
+[Tests 3 to 6.txt]()     
 [Tests 7 to 11.txt]()   
 
 ## Evaluation (10  Marks)
