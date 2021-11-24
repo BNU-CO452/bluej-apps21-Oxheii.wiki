@@ -79,15 +79,15 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 |:---:|-----|------|------|------|------|
 | 01 | Print products | "print" | 10 Products printed | 10 Products Printed |Had to add products before printing as it doesn't register  |
 | 02 | Quit App | "quit" | Application ends | Application Ends |No problems with it ending |
-| 03 | Add Product | "add", new ID and name | Product added | Product Added | |
-| 04 | Add Product | "add", existing ID | Error Message | Error Messages shows up | |
-| 05 | Remove Product | "remove", existing ID | Product Removed | Product Removed | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message | Error message shown | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | could not buy | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | could only see after restock | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | search not working | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | low stock not working | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | list of products restocked | |
+| 03 | Add Product | "add", new ID and name | Product added | Product Added | Worked Completely |
+| 04 | Add Product | "add", existing ID | Error Message | Error Messages shows up |Error message works |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Product Removed |Worked Completely |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error message shown |Error message works |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | could not buy |Couldn't work |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | could only see after restock |Sell works |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | search not working |Does not work |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | low stock not working |Low stock not working |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | list of products restocked |Listing Works |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
@@ -97,8 +97,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Feature (Buy Function) /Improvement ( and improvement for the application would be to get the buy functionality as I struggled on implementing it into my application) /Limitation (Lack of knowledge needing more time to teach myself this skill)
+2. Feature (Search Function)/ Improvement (for the application would be to get the buy functionality as I struggled on implementing it into my application) /Limitation
+3. Feature (Low stock) /Improvement (Not sure why this function wasn't working however in the future ill spend more time testing as I go to make every function work).
