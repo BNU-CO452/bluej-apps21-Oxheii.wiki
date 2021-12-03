@@ -68,7 +68,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML](https://user-images.githubusercontent.com/91742457/144626446-505f881f-2392-403b-87b6-1a67646af199.JPG)
+
 ## Testing
 
 ### Black Box Testing (10 marks)
